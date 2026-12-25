@@ -1,0 +1,21 @@
+{
+  "name": "draci-majak",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dračí maják – offline hra pro trénink pozornosti (Android tablet)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/build.mjs --logic && node --test tests/logic.test.mjs",
+    "qa": "node scripts/qa.mjs",
+    "assets": "node scripts/assets.mjs",
+    "apk": "bash android/build-apk.sh",
+    "qa:apk": "node scripts/qa-apk.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/baloo-2": "^5.2.7",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0"
+  }
+}

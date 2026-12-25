@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Dračí maják</string>
+  <color name="noc">#0a1238</color>
+  <style name="Hra" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+    <item name="android:windowBackground">@color/noc</item>
+    <item name="android:statusBarColor">@color/noc</item>
+    <item name="android:navigationBarColor">@color/noc</item>
+  </style>
+</resources>
